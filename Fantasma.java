@@ -19,8 +19,8 @@ public class Fantasma{
         System.out.println("Se ha observado " + avistamientos + " veces.");
     }
 
-    public void poseer(){
-        System.out.println("El fantasma ha poseido a alguien.");
+    public String poseer(Enterrador victima){
+        return "El fantasma ha poseido a "+victima.getNombre();
     }    
 
     public void verpeligro(){

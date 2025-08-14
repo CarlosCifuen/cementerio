@@ -37,12 +37,16 @@ public class Enterrador {
         System.out.println("Cuida las tumbas del cementerio.");
     }
 
-    public void Desenterrar() {
+    public void desenterrar() {
         System.out.println("Desentierra a un muerto.");
     }
 
-    public void Cavarfosa() {
+    public void cavarfosa() {
         System.out.println("Cava una fosa.");
+    }
+
+    public String getNombre (){
+        return nombre;
     }
 
 }
